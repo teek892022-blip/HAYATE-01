@@ -1,0 +1,809 @@
+{
+  "phase": "final",
+  "time": 350,
+  "i": 22,
+  "opening": "2g2f 8c8d 7g7f 4a3b",
+  "hayate": "black",
+  "result": "win",
+  "reason": "mate",
+  "ply": 117,
+  "moves": [
+    "2g2f",
+    "8c8d",
+    "7g7f",
+    "4a3b",
+    "4i5h",
+    "1c1d",
+    "5i6h",
+    "8d8e",
+    "3i4h",
+    "3c3d",
+    "8h2b+",
+    "3a2b",
+    "B*4e",
+    "B*5d",
+    "4e5d",
+    "5c5d",
+    "B*5c",
+    "7c7d",
+    "9g9f",
+    "B*6d",
+    "5c6d+",
+    "6c6d",
+    "8i7g",
+    "2b3c",
+    "B*6c",
+    "8e8f",
+    "8g8f",
+    "8b8f",
+    "6c5d+",
+    "8f8i+",
+    "7i7h",
+    "8i8h",
+    "5d6d",
+    "P*8b",
+    "P*8c",
+    "8h8c",
+    "6i7i",
+    "7a6b",
+    "6d5d",
+    "6b6c",
+    "5d5e",
+    "5a4a",
+    "5e6f",
+    "8c8f",
+    "P*8g",
+    "8f8c",
+    "5g5f",
+    "8a7c",
+    "6f5e",
+    "P*5d",
+    "5e4e",
+    "7c8e",
+    "8g8f",
+    "8e7g+",
+    "7h7g",
+    "4c4d",
+    "4e3f",
+    "6a5b",
+    "7i7h",
+    "N*6e",
+    "7g6f",
+    "B*2d",
+    "N*4f",
+    "3d3e",
+    "3f2g",
+    "6c6d",
+    "2g5d",
+    "5b6c",
+    "5d2g",
+    "3c4b",
+    "2f2e",
+    "2d1c",
+    "6h6i",
+    "2a3c",
+    "2g1h",
+    "4d4e",
+    "6f6e",
+    "6d6e",
+    "6g6f",
+    "6e5f",
+    "P*5g",
+    "8c8f",
+    "P*8g",
+    "8f7f",
+    "5g5f",
+    "S*7g",
+    "7h7g",
+    "7f7g",
+    "N*4d",
+    "G*7h",
+    "6i5i",
+    "4b4c",
+    "4d3b+",
+    "4a3b",
+    "5i4i",
+    "7g8h",
+    "G*9h",
+    "8h7i",
+    "4h5i",
+    "6c5c",
+    "S*3d",
+    "4e4f",
+    "3d3c+",
+    "3b3c",
+    "N*4e",
+    "3c4b",
+    "S*3c",
+    "4b3a",
+    "4e5c+",
+    "4f4g+",
+    "G*3b",
+    "4c3b",
+    "5c4b",
+    "3a2a",
+    "3c3b+",
+    "2a1b",
+    "S*2a"
+  ],
+  "log": [
+    {
+      "engine": "HAYATE",
+      "ms": 357,
+      "u": "4i5h",
+      "info": "info depth 6 time 160 nodes 10036 nps 62725 score cp 52 pv 4i5h"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "1c1d",
+      "info": "info depth 5 nodes 14240 score cp -4 pv 1c1d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 274,
+      "u": "5i6h",
+      "info": "info depth 8 time 270 nodes 48610 nps 180037 score cp 71 pv 5i6h"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "8d8e",
+      "info": "info depth 5 nodes 13862 score cp 13 pv 8d8e"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 357,
+      "u": "3i4h",
+      "info": "info depth 7 time 167 nodes 21209 nps 127000 score cp 100 pv 3i4h"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "3c3d",
+      "info": "info depth 4 nodes 11305 score cp 19 pv 3c3d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 353,
+      "u": "8h2b+",
+      "info": "info depth 6 time 47 nodes 6388 nps 135915 score cp 101 pv 8h2b+"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 404,
+      "u": "3a2b",
+      "info": "info depth 4 nodes 8277 score cp 18 pv 3a2b"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 350,
+      "u": "B*4e",
+      "info": "info depth 6 time 143 nodes 18097 nps 126552 score cp 61 pv B*4e"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "B*5d",
+      "info": "info depth 3 nodes 9671 score cp 18 pv B*5d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 355,
+      "u": "4e5d",
+      "info": "info depth 7 time 129 nodes 18492 nps 143349 score cp 115 pv 4e5d"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "5c5d",
+      "info": "info depth 4 nodes 7704 score cp 25 pv 5c5d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 349,
+      "u": "B*5c",
+      "info": "info depth 7 time 166 nodes 31399 nps 189151 score cp 73 pv B*5c"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 411,
+      "u": "7c7d",
+      "info": "info depth 3 nodes 11160 score cp 30 pv 7c7d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 330,
+      "u": "9g9f",
+      "info": "info depth 7 time 327 nodes 45003 nps 137624 score cp 99 pv 9g9f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "B*6d",
+      "info": "info depth 3 nodes 9523 score cp 15 pv B*6d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 346,
+      "u": "5c6d+",
+      "info": "info depth 8 time 345 nodes 47402 nps 137397 score cp 105 pv 5c6d+"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "6c6d",
+      "info": "info depth 4 nodes 8100 score cp 22 pv 6c6d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 353,
+      "u": "8i7g",
+      "info": "info depth 6 time 199 nodes 23155 nps 116357 score cp 88 pv 8i7g"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "2b3c",
+      "info": "info depth 2 nodes 2370 score cp 29 pv 2b3c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 344,
+      "u": "B*6c",
+      "info": "info depth 9 time 333 nodes 44157 nps 132604 score cp 436 pv B*6c"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 401,
+      "u": "8e8f",
+      "info": "info depth 3 nodes 8342 score cp -434 pv 8e8f"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 352,
+      "u": "8g8f",
+      "info": "info depth 8 time 174 nodes 23161 nps 133109 score cp 444 pv 8g8f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 424,
+      "u": "8b8f",
+      "info": "info depth 3 nodes 11685 score cp -377 pv 8b8f"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 364,
+      "u": "6c5d+",
+      "info": "info depth 7 time 189 nodes 26392 nps 139640 score cp 444 pv 6c5d+"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "8f8i+",
+      "info": "info depth 3 nodes 16788 score cp -362 pv 8f8i+"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 351,
+      "u": "7i7h",
+      "info": "info depth 6 time 46 nodes 4576 nps 99478 score cp 400 pv 7i7h"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "8i8h",
+      "info": "info depth 3 nodes 14074 score cp -262 pv 8i8h"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 350,
+      "u": "5d6d",
+      "info": "info depth 6 time 214 nodes 24606 nps 114981 score cp 476 pv 5d6d"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "P*8b",
+      "info": "info depth 3 nodes 15542 score cp -373 pv P*8b"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 262,
+      "u": "P*8c",
+      "info": "info depth 7 time 261 nodes 35272 nps 135142 score cp 327 pv P*8c"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "8h8c",
+      "info": "info depth 3 nodes 13736 score cp -210 pv 8h8c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 311,
+      "u": "6i7i",
+      "info": "info depth 7 time 309 nodes 41757 nps 135136 score cp 298 pv 6i7i"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 404,
+      "u": "7a6b",
+      "info": "info depth 3 nodes 18041 score cp -198 pv 7a6b"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 351,
+      "u": "6d5d",
+      "info": "info depth 7 time 182 nodes 25578 nps 140538 score cp 289 pv 6d5d"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "6b6c",
+      "info": "info depth 3 nodes 11896 score cp -192 pv 6b6c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 344,
+      "u": "5d5e",
+      "info": "info depth 7 time 340 nodes 41489 nps 122026 score cp 266 pv 5d5e"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 407,
+      "u": "5a4a",
+      "info": "info depth 3 nodes 17920 score cp -167 pv 5a4a"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 348,
+      "u": "5e6f",
+      "info": "info depth 7 time 137 nodes 24093 nps 175861 score cp 263 pv 5e6f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "8c8f",
+      "info": "info depth 3 nodes 10429 score cp -203 pv 8c8f"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 350,
+      "u": "P*8g",
+      "info": "info depth 7 time 195 nodes 30300 nps 155385 score cp 240 pv P*8g"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "8f8c",
+      "info": "info depth 3 nodes 9529 score cp -213 pv 8f8c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 356,
+      "u": "5g5f",
+      "info": "info depth 6 time 71 nodes 6568 nps 92507 score cp 232 pv 5g5f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "8a7c",
+      "info": "info depth 3 nodes 11265 score cp -200 pv 8a7c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 353,
+      "u": "6f5e",
+      "info": "info depth 6 time 182 nodes 34986 nps 192231 score cp 211 pv 6f5e"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "P*5d",
+      "info": "info depth 3 nodes 12954 score cp -190 pv P*5d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 316,
+      "u": "5e4e",
+      "info": "info depth 8 time 310 nodes 51092 nps 164813 score cp 65 pv 5e4e"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 404,
+      "u": "7c8e",
+      "info": "info depth 3 nodes 11989 score cp -143 pv 7c8e"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 356,
+      "u": "8g8f",
+      "info": "info depth 6 time 214 nodes 24133 nps 112771 score cp 178 pv 8g8f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "8e7g+",
+      "info": "info depth 3 nodes 9443 score cp -115 pv 8e7g+"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 327,
+      "u": "7h7g",
+      "info": "info depth 7 time 315 nodes 66918 nps 212438 score cp 92 pv 7h7g"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "4c4d",
+      "info": "info depth 3 nodes 24053 score cp -176 pv 4c4d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 352,
+      "u": "4e3f",
+      "info": "info depth 6 time 19 nodes 4446 nps 234000 score cp 92 pv 4e3f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "6a5b",
+      "info": "info depth 3 nodes 17713 score cp -183 pv 6a5b"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 358,
+      "u": "7i7h",
+      "info": "info depth 6 time 64 nodes 12737 nps 199016 score cp 125 pv 7i7h"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "N*6e",
+      "info": "info depth 2 nodes 4102 score cp -159 pv N*6e"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 248,
+      "u": "7g6f",
+      "info": "info depth 8 time 244 nodes 46038 nps 188680 score cp 168 pv 7g6f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "B*2d",
+      "info": "info depth 3 nodes 16025 score cp -348 pv B*2d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 348,
+      "u": "N*4f",
+      "info": "info depth 6 time 188 nodes 27765 nps 147686 score cp 427 pv N*4f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "3d3e",
+      "info": "info depth 5 nodes 41781 score cp -493 pv 3d3e"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 352,
+      "u": "3f2g",
+      "info": "info depth 8 time 94 nodes 19660 nps 209149 score cp 480 pv 3f2g"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 406,
+      "u": "6c6d",
+      "info": "info depth 4 nodes 15755 score cp -493 pv 6c6d"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 238,
+      "u": "2g5d",
+      "info": "info depth 7 time 235 nodes 17294 nps 73591 score cp 459 pv 2g5d"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "5b6c",
+      "info": "info depth 4 nodes 18107 score cp -426 pv 5b6c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 351,
+      "u": "5d2g",
+      "info": "info depth 6 time 76 nodes 16570 nps 218026 score cp 454 pv 5d2g"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 406,
+      "u": "3c4b",
+      "info": "info depth 4 nodes 27648 score cp -434 pv 3c4b"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 284,
+      "u": "2f2e",
+      "info": "info depth 7 time 280 nodes 53399 nps 190711 score cp 452 pv 2f2e"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "2d1c",
+      "info": "info depth 4 nodes 29956 score cp -426 pv 2d1c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 352,
+      "u": "6h6i",
+      "info": "info depth 5 time 10 nodes 2530 nps 253000 score cp 452 pv 6h6i"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 408,
+      "u": "2a3c",
+      "info": "info depth 3 nodes 5498 score cp -439 pv 2a3c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 351,
+      "u": "2g1h",
+      "info": "info depth 6 time 110 nodes 15650 nps 142273 score cp 369 pv 2g1h"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 404,
+      "u": "4d4e",
+      "info": "info depth 4 nodes 21285 score cp -173 pv 4d4e"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 251,
+      "u": "6f6e",
+      "info": "info depth 8 time 245 nodes 36373 nps 148461 score cp -48 pv 6f6e"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 404,
+      "u": "6d6e",
+      "info": "info depth 4 nodes 13384 score cp -64 pv 6d6e"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 271,
+      "u": "6g6f",
+      "info": "info depth 7 time 266 nodes 44691 nps 168011 score cp -60 pv 6g6f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "6e5f",
+      "info": "info depth 2 nodes 4220 score cp 99 pv 6e5f"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 351,
+      "u": "P*5g",
+      "info": "info depth 7 time 154 nodes 23371 nps 151760 score cp 80 pv P*5g"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "8c8f",
+      "info": "info depth 3 nodes 24642 score cp -37 pv 8c8f"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 262,
+      "u": "P*8g",
+      "info": "info depth 7 time 256 nodes 47713 nps 186379 score cp 15 pv P*8g"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "8f7f",
+      "info": "info depth 3 nodes 29891 score cp -204 pv 8f7f"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 320,
+      "u": "5g5f",
+      "info": "info depth 7 time 314 nodes 47012 nps 149720 score cp 195 pv 5g5f"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "S*7g",
+      "info": "info depth 2 nodes 7425 score cp -244 pv S*7g"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 352,
+      "u": "7h7g",
+      "info": "info depth 8 time 344 nodes 73805 nps 214549 score cp 220 pv 7h7g"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 404,
+      "u": "7f7g",
+      "info": "info depth 4 nodes 30769 score cp -261 pv 7f7g"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 278,
+      "u": "N*4d",
+      "info": "info depth 7 time 276 nodes 57531 nps 208446 score cp 366 pv N*4d"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 398,
+      "u": "G*7h",
+      "info": "info depth 3 nodes 16821 score cp -261 pv G*7h"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 349,
+      "u": "6i5i",
+      "info": "info depth 7 time 212 nodes 46372 nps 218736 score cp 509 pv 6i5i"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 401,
+      "u": "4b4c",
+      "info": "info depth 4 nodes 15534 score cp -573 pv 4b4c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 349,
+      "u": "4d3b+",
+      "info": "info depth 6 time 106 nodes 24663 nps 232670 score cp 465 pv 4d3b+"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "4a3b",
+      "info": "info depth 3 nodes 10700 score cp -641 pv 4a3b"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 348,
+      "u": "5i4i",
+      "info": "info depth 6 time 61 nodes 14496 nps 237639 score cp 472 pv 5i4i"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "7g8h",
+      "info": "info depth 3 nodes 39127 score cp -512 pv 7g8h"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 331,
+      "u": "G*9h",
+      "info": "info depth 6 time 328 nodes 70830 nps 215945 score cp 469 pv G*9h"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 410,
+      "u": "8h7i",
+      "info": "info depth 3 nodes 11811 score cp -714 pv 8h7i"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 349,
+      "u": "4h5i",
+      "info": "info depth 5 time 347 nodes 70219 nps 202360 score cp 350 pv 4h5i"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 405,
+      "u": "6c5c",
+      "info": "info depth 3 nodes 52447 score cp -499 pv 6c5c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 348,
+      "u": "S*3d",
+      "info": "info depth 6 time 221 nodes 49927 nps 225914 score cp 443 pv S*3d"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 402,
+      "u": "4e4f",
+      "info": "info depth 4 nodes 41741 score cp -419 pv 4e4f"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 349,
+      "u": "3d3c+",
+      "info": "info depth 7 time 206 nodes 40562 nps 196903 score cp 1104 pv 3d3c+"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 409,
+      "u": "3b3c",
+      "info": "info depth 4 nodes 7050 score cp -457 pv 3b3c"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 358,
+      "u": "N*4e",
+      "info": "info depth 7 time 164 nodes 33262 nps 202817 score cp 1350 pv N*4e"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "3c4b",
+      "info": "info depth 4 nodes 10088 score cp -457 pv 3c4b"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 349,
+      "u": "S*3c",
+      "info": "info depth 7 time 224 nodes 45580 nps 203482 score cp 1610 pv S*3c"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 403,
+      "u": "4b3a",
+      "info": "info depth 5 nodes 28972 score cp -1492 pv 4b3a"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 349,
+      "u": "4e5c+",
+      "info": "info depth 7 time 83 nodes 18898 nps 227687 score cp 1315 pv 4e5c+"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 404,
+      "u": "4f4g+",
+      "info": "info depth 2 nodes 9068 score cp -1297 pv 4f4g+"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 283,
+      "u": "G*3b",
+      "info": "info depth 6 time 280 nodes 41615 nps 148625 score mate 7 pv G*3b"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 188,
+      "u": "4c3b",
+      "info": "info depth 5 nodes 5160 score cp -899994 pv 4c3b"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 7,
+      "u": "5c4b",
+      "info": "info depth 3 time 3 nodes 491 nps 163667 score mate 5 pv 5c4b"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 79,
+      "u": "3a2a",
+      "info": "info depth 3 nodes 862 score cp -899996 pv 3a2a"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 3,
+      "u": "3c3b+",
+      "info": "info depth 2 time 2 nodes 202 nps 101000 score mate 3 pv 3c3b+"
+    },
+    {
+      "engine": "AYAME",
+      "ms": 77,
+      "u": "2a1b",
+      "info": "info depth 2 nodes 100 score cp -899998 pv 2a1b"
+    },
+    {
+      "engine": "HAYATE",
+      "ms": 2,
+      "u": "S*2a",
+      "info": "info depth 1 time 1 nodes 87 nps 87000 score mate 1 pv S*2a"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+﻿#KIF version=2.0 encoding=UTF-8
+手合割：平手
+先手：HAYATE-01
+後手：AYAME-01
+手数----指手---------消費時間--
+   1 ２六歩(27) (00:00 / 00:00:00)
+*指定局面までの初期手順
+   2 ８四歩(83) (00:00 / 00:00:00)
+*指定局面までの初期手順
+   3 ２五歩(26) (00:00 / 00:00:00)
+*指定局面までの初期手順
+   4 ８五歩(84) (00:00 / 00:00:00)
+*指定局面までの初期手順
+   5 ２四歩(25) (00:00 / 00:00:00)
+*329ms info depth 6 time 307 nodes 6635 nps 21612 score cp 15 pv 2e2d
+   6 ２四歩(23) (00:00 / 00:00:00)
+*417ms info depth 3 nodes 1908 score cp -29 pv 2c2d
+   7 ２四飛(28) (00:00 / 00:00:00)
+*346ms info depth 8 time 325 nodes 24644 nps 75828 score cp -24 pv 2h2d
+   8 ８六歩(85) (00:00 / 00:00:00)
+*408ms info depth 4 nodes 15700 score cp 1 pv 8e8f
+   9 ２三歩打 (00:00 / 00:00:00)
+*284ms info depth 9 time 276 nodes 45167 nps 163649 score cp -258 pv P*2c
+  10 ８七歩成(86) (00:00 / 00:00:01)
+*406ms info depth 5 nodes 20273 score cp 238 pv 8f8g+
+  11 ２二歩成(23) (00:00 / 00:00:01)
+*316ms info depth 9 time 308 nodes 44739 nps 145256 score cp -271 pv 2c2b+
+  12 ２二銀(31) (00:00 / 00:00:01)
+*402ms info depth 3 nodes 7609 score cp 238 pv 3a2b
+  13 ２八飛(24) (00:00 / 00:00:01)
+*288ms info depth 8 time 285 nodes 33226 nps 116582 score cp -298 pv 2d2h
+  14 ２六歩打 (00:00 / 00:00:02)
+*404ms info depth 3 nodes 13435 score cp 259 pv P*2f
+  15 ２六飛(28) (00:00 / 00:00:01)
+*348ms info depth 8 time 346 nodes 30765 nps 88916 score cp -88 pv 2h2f
+  16 ８八と(87) (00:00 / 00:00:02)
+*407ms info depth 3 nodes 10375 score cp -33 pv 8g8h
+  17 ８三歩打 (00:00 / 00:00:02)
+*350ms info depth 7 time 121 nodes 21412 nps 176959 score cp -121 pv P*8c
+  18 ９二飛(82) (00:00 / 00:00:02)
+*402ms info depth 2 nodes 3941 score cp -33 pv 8b9b
+  19 ８八銀(79) (00:00 / 00:00:02)
+*355ms info depth 5 time 196 nodes 20976 nps 107020 score cp 117 pv 7i8h
+  20 ７四角打 (00:00 / 00:00:03)
+*403ms info depth 2 nodes 7664 score cp -31 pv B*7d
+  21 ２三歩打 (00:00 / 00:00:02)
+*256ms info depth 7 time 249 nodes 40912 nps 164305 score cp 137 pv P*2c
+  22 ２五歩打 (00:00 / 00:00:03)
+*402ms info depth 3 nodes 10718 score cp -252 pv P*2e
+  23 ４六飛(26) (00:00 / 00:00:03)
+*350ms info depth 8 time 183 nodes 34346 nps 187683 score cp 332 pv 2f4f
+  24 ２三銀(22) (00:00 / 00:00:04)
+*406ms info depth 4 nodes 19562 score cp -133 pv 2b2c
+  25 ４三飛成(46) (00:00 / 00:00:03)
+*348ms info depth 7 time 71 nodes 12295 nps 173169 score cp 354 pv 4f4c+
+  26 ４二金(41) (00:00 / 00:00:04)
+*405ms info depth 3 nodes 15959 score cp -225 pv 4a4b
+  27 ４四龍(43) (00:00 / 00:00:03)
+*243ms info depth 7 time 239 nodes 30969 nps 129577 score cp 527 pv 4c4d
+  28 ８三角(74) (00:00 / 00:00:04)
+*409ms info depth 3 nodes 12522 score cp -164 pv 7d8c
+  29 ２二歩打 (00:00 / 00:00:04)
+*347ms info depth 8 time 341 nodes 54088 nps 158616 score cp 567 pv P*2b
+  30 ８七歩打 (00:00 / 00:00:05)
+*405ms info depth 3 nodes 11082 score cp -383 pv P*8g
+  31 ８七銀(88) (00:00 / 00:00:04)
+*340ms info depth 8 time 330 nodes 52143 nps 158009 score cp 743 pv 8h8g
+  32 ４八歩打 (00:00 / 00:00:05)
+*402ms info depth 3 nodes 11347 score cp -642 pv P*4h
+  33 ４八玉(59) (00:00 / 00:00:04)
+*356ms info depth 7 time 185 nodes 25689 nps 138859 score cp 1160 pv 5i4h
+  34 ８八歩打 (00:00 / 00:00:06)
+*409ms info depth 3 nodes 13305 score cp -1031 pv P*8h
+  35 ２一歩成(22) (00:00 / 00:00:05)
+*245ms info depth 7 time 233 nodes 22454 nps 96369 score cp 1104 pv 2b2a+
+  36 ８九歩成(88) (00:00 / 00:00:06)
+*405ms info depth 3 nodes 10503 score cp -881 pv 8h8i+
+  37 ４三桂打 (00:00 / 00:00:05)
+*349ms info depth 5 time 22 nodes 2216 nps 100727 score cp 1104 pv N*4c
+  38 ５二玉(51) (00:00 / 00:00:06)
+*403ms info depth 4 nodes 12092 score cp -760 pv 5a5b
+  39 ３一桂成(43) (00:00 / 00:00:05)
+*294ms info depth 6 time 288 nodes 30382 nps 105493 score cp 1017 pv 4c3a+
+  40 ９九と(89) (00:00 / 00:00:07)
+*407ms info depth 2 nodes 5249 score cp -733 pv 8i9i
+  41 ８四歩打 (00:00 / 00:00:06)
+*347ms info depth 6 time 215 nodes 18623 nps 86619 score cp 858 pv P*8d
+  42 ６五角(83) (00:00 / 00:00:07)
+*408ms info depth 2 nodes 3798 score cp -360 pv 8c6e
+  43 ４一角打 (00:00 / 00:00:06)
+*365ms info depth 5 time 184 nodes 19424 nps 105565 score cp 579 pv B*4a
+  44 ４一金(42) (00:00 / 00:00:08)
+*405ms info depth 4 nodes 5182 score cp 228 pv 4b4a
+  45 ４一龍(44) (00:00 / 00:00:06)
+*362ms info depth 6 time 127 nodes 12078 nps 95102 score cp 528 pv 4d4a
+  46 ６二玉(52) (00:00 / 00:00:08)
+*403ms info depth 4 nodes 7351 score cp -225 pv 5b6b
+  47 ７六銀(87) (00:00 / 00:00:07)
+*262ms info depth 7 time 260 nodes 42124 nps 162015 score cp 496 pv 8g7f
+  48 ５一金(61) (00:00 / 00:00:08)
+*403ms info depth 2 nodes 5718 score cp -225 pv 6a5a
+  49 ６五銀(76) (00:00 / 00:00:07)
+*356ms info depth 6 time 214 nodes 30480 nps 142430 score cp 407 pv 7f6e
+  50 ４一金(51) (00:00 / 00:00:09)
+*402ms info depth 2 nodes 5733 score cp -203 pv 5a4a
+  51 ４一成桂(31) (00:00 / 00:00:07)
+*352ms info depth 5 time 50 nodes 6389 nps 127780 score cp 334 pv 3a4a
+  52 ８八飛打 (00:00 / 00:00:09)
+*402ms info depth 2 nodes 5783 score cp -26 pv R*8h
+  53 ６八金打 (00:00 / 00:00:08)
+*357ms info depth 4 time 28 nodes 2705 nps 96607 score cp 323 pv G*6h
+  54 ８五飛成(88) (00:00 / 00:00:10)
+*403ms info depth 2 nodes 10716 score cp -261 pv 8h8e+
+  55 ５一角打 (00:00 / 00:00:08)
+*324ms info depth 7 time 316 nodes 62543 nps 197921 score cp 1229 pv B*5a
+  56 ６一玉(62) (00:00 / 00:00:10)
+*403ms info depth 4 nodes 11164 score cp -611 pv 6b6a
+  57 ３三角成(51) (00:00 / 00:00:08)
+*245ms info depth 6 time 231 nodes 23584 nps 102095 score cp 1229 pv 5a3c+
+  58 １四銀(23) (00:00 / 00:00:10)
+*403ms info depth 2 nodes 6967 score cp -611 pv 2c1d
+  59 ５一馬(33) (00:00 / 00:00:08)
+*17ms info depth 2 time 13 nodes 778 nps 59846 score mate 3 pv 3c5a
+  60 ７二玉(61) (00:00 / 00:00:11)
+*130ms info depth 2 nodes 175 score cp -899998 pv 6a7b
+  61 ８三金打 (00:00 / 00:00:08)
+*5ms info depth 1 time 3 nodes 95 nps 31667 score mate 1 pv G*8c
+  62 詰み

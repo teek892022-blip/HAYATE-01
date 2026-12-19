@@ -1,0 +1,35 @@
+phase,ms,index,hayate,result,reason,ply,hayate_actual_ms,ayame_actual_ms,opening
+final,1000,0,black,win,mate,97,876.7,1015.3,
+final,1000,1,white,win,mate,66,834.6,1001.9,
+final,350,0,black,win,mate,55,279.3,382.7,
+final,350,1,white,win,mate,62,293.0,386.0,
+final,350,2,black,win,mate,77,309.1,392.7,7g7f 3c3d 2g2f 4c4d
+final,350,3,white,win,mate,54,301.6,396.0,7g7f 3c3d 2g2f 4c4d
+final,350,4,black,win,mate,61,301.2,395.1,2g2f 8c8d 2f2e 8d8e
+final,350,5,white,win,mate,94,315.6,401.9,2g2f 8c8d 2f2e 8d8e
+final,350,6,black,win,mate,81,316.4,397.9,7g7f 8c8d 6i7h 3c3d
+final,350,7,white,win,mate,108,315.8,404.8,7g7f 8c8d 6i7h 3c3d
+final,350,8,black,win,mate,91,317.6,400.2,7g7f 3c3d 6g6f 8c8d
+final,350,9,white,win,mate,98,306.3,396.8,7g7f 3c3d 6g6f 8c8d
+final,350,10,black,win,mate,91,314.9,400.0,2g2f 3c3d 7g7f 8b3b
+final,350,11,white,win,mate,102,295.5,391.9,2g2f 3c3d 7g7f 8b3b
+final,350,12,black,win,mate,69,296.9,391.7,7g7f 3c3d 8h2b+ 3a2b
+final,350,13,white,win,mate,78,303.7,389.6,7g7f 3c3d 8h2b+ 3a2b
+final,350,14,black,win,mate,55,324.1,405.8,7g7f 8c8d 7i6h 3c3d
+final,350,15,white,win,mate,90,305.8,393.2,7g7f 8c8d 7i6h 3c3d
+final,350,16,black,win,mate,97,304.0,396.5,2g2f 3c3d 2f2e 2b3c
+final,350,17,white,win,mate,126,311.7,396.8,2g2f 3c3d 2f2e 2b3c
+final,350,18,black,win,mate,65,293.5,380.5,7g7f 3c3d 7i6h 4c4d
+final,350,19,white,win,mate,92,307.1,393.0,7g7f 3c3d 7i6h 4c4d
+final,350,20,black,win,mate,95,308.7,395.7,7g7f 8c8d 2g2f 8d8e
+final,350,21,white,win,mate,80,299.3,384.9,7g7f 8c8d 2g2f 8d8e
+final,350,22,black,win,mate,117,314.9,388.8,2g2f 8c8d 7g7f 4a3b
+final,350,23,white,win,mate,52,290.0,380.9,2g2f 8c8d 7g7f 4a3b
+pilot,180,0,black,win,mate,91,157.0,230.0,
+pilot,180,1,white,win,mate,94,156.4,231.6,
+pilot,180,2,black,win,mate,97,156.5,229.1,7g7f 3c3d
+pilot,180,3,white,win,mate,88,158.6,233.0,7g7f 3c3d
+pilot,180,4,black,win,mate,69,156.4,228.5,2g2f 8c8d
+pilot,180,5,white,win,mate,92,161.0,232.4,2g2f 8c8d
+pilot,180,6,black,win,mate,109,163.2,234.2,7g7f 8c8d
+pilot,180,7,white,win,mate,154,168.3,233.1,7g7f 8c8d
